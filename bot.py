@@ -222,13 +222,7 @@ async def help(update: Update, context: ContextTypes.DEFAULT_TYPE):
 
 # Запуск бота
 def main():
-    """load_dotenv()
-    TOKEN = os.getenv('BOT_TOKEN')
 
-    if not TOKEN:
-        print("ОШИБКА: Токен не найден!")
-        print("Убедись, что в файле .env есть строка: BOT_TOKEN=твой_токен_здесь")
-        exit(1)"""
     
     TOKEN = ''
     # Создаём приложение
