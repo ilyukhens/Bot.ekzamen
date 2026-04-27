@@ -177,7 +177,7 @@ async def handle_message(update: Update, context: ContextTypes.DEFAULT_TYPE):
     except ValueError as e:
         await update.message.reply_text(f"Ошибка в данных: {str(e)}\nПроверьте правильность ввода.")
     except Exception as e:
-        await update.message.reply_text(f"❌ Произошла ошибка: {str(e)}")
+        await update.message.reply_text(f"Произошла ошибка: {str(e)}")
 
 async def histori(update: Update, context: ContextTypes.DEFAULT_TYPE):
 
